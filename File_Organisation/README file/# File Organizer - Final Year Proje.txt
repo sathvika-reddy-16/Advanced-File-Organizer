@@ -1,0 +1,16 @@
+# File Organizer - Final Year Project
+
+## Overview
+This Java Swing application organizes files in a selected folder into categorized subfolders based on file types. It supports recursive organization, logging, and date-stamped folders.
+
+## Features
+- Recursive File Organization
+- Skips .java and .class files
+- Logs all file movements in `organizer_log.txt`
+- Date-stamped folders (e.g., Documents_2025-08-15)
+- Clean, professional Swing GUI
+
+## How to Use
+1. Compile the Java code:
+   ```bash
+   javac src/FileOrganizerGUI.java
